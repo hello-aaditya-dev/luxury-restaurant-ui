@@ -1,0 +1,398 @@
+:root {
+  --black: #0a0a0a;
+  --card-bg: #141414;
+  --card-border: #272727;
+  --orange: #c8692a;
+  --orange-light: #e07d3a;
+  --text-primary: #f0ebe3;
+  --text-muted: #7a6f65;
+  --text-sub: #a89a8e;
+  --gold-line: rgba(200, 105, 42, 0.35);
+
+  --font-display: 'Cormorant Garamond', serif;
+  --font-body: 'Jost', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  background-color: var(--black);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+body {
+  padding: 20px 24px;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 5vw, 3.8rem);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.title-divider {
+  display: flex;
+  justify-content: center;
+  margin-top: 14px;
+}
+
+.title-divider svg {
+  width: 120px;
+  height: 24px;
+}
+
+.drinks {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.drink-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.drink-card {
+  max-width: 260px;
+  margin: 0 auto;
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 22px;
+  padding: 18px 16px 22px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.featured {
+  border: 1px solid rgba(200, 105, 42, 0.6);
+  box-shadow: 0 0 18px rgba(200, 105, 42, 0.12);
+}
+
+.badge {
+  position: absolute;
+
+  top: 18px;
+  left: 18px;
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 6px 12px;
+
+  border-radius: 30px;
+
+  border: 1px solid rgba(200, 105, 42, 0.4);
+
+  color: var(--orange);
+
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.badge svg {
+  width: 10px;
+  height: 10px;
+}
+
+.badge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--orange);
+}
+
+.card-image {
+  width: 100%;
+  height: 230px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.drink-image {
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.45));
+}
+
+.card-content {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.item-title {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.item-description {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.divider {
+  width: 34px;
+  height: 1px;
+  background-color: var(--gold-line);
+  margin-bottom: 16px;
+}
+
+.price {
+  font-size: 18px;
+  color: var(--orange);
+  font-weight: 500;
+}
+
+.special-offer {
+  width: 100%;
+  margin-top: 24px;
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 24px;
+  padding: 24px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  overflow: hidden;
+}
+
+.special-image {
+  width: 220px;
+  height: 220px;
+  border-radius: 20px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.special-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.special-copy {
+  flex: 1;
+}
+
+.special-label {
+  display: block;
+  color: var(--orange);
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.special-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  line-height: 1.05;
+  margin-bottom: 12px;
+}
+
+.special-subtitle {
+  font-size: 15px;
+  color: var(--text-sub);
+  margin-bottom: 16px;
+}
+
+.special-text {
+  width: 100%;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+.cta-button {
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 22px;
+  border-radius: 34px;
+  border: 1px solid rgba(200, 105, 42, 0.5);
+  color: var(--orange);
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.cta-button svg {
+  width: 16px;
+  height: 16px;
+}
+
+.decor-graphic {
+  width: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.decor-graphic svg {
+  height: 180px;
+}
+
+.footer {
+  width: 100%;
+
+  margin-top: 40px;
+  padding-top: 24px;
+
+  border-top: 1px solid var(--gold-line);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+
+  gap: 20px;
+}
+
+.footer-note {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.footer-dot {
+  color: var(--orange);
+}
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.social-links span {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-right: 6px;
+}
+
+.social-icon {
+  width: 34px;
+  height: 34px;
+
+  border-radius: 50%;
+
+  border: 1px solid var(--card-border);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.social-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+@media (max-width: 1100px) {
+  .drink-grid {
+    grid-template-columns: repeat(2, minmax(200px, 1fr));
+    gap: 16px;
+  }
+
+  .drink-card {
+    max-width: none;
+  }
+
+  .special-offer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .special-image {
+    width: 100%;
+    max-width: 320px;
+    height: 220px;
+  }
+
+  .special-text {
+    width: 100%;
+  }
+
+  .decor-graphic {
+    display: none;
+  }
+}
+
+@media (max-width: 820px) {
+  body {
+    padding: 18px 14px;
+  }
+
+  .title {
+    font-size: 2.8rem;
+  }
+
+  .drink-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .drink-card {
+    width: 100%;
+  }
+
+  .special-heading {
+    font-size: 2rem;
+  }
+
+  .special-image {
+    width: 100%;
+    height: 220px;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
